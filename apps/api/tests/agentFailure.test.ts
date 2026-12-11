@@ -1,8 +1,14 @@
 import { describe, it, expect, beforeEach } from 'vitest';
 import type { EmployeeCase } from '@onboarding/shared';
+import crypto from 'node:crypto';
+import path from 'node:path';
+import os from 'node:os';
+
+// Isolate test DB so running vitest never wipes data/onboarding.db
+process.env.DATABASE_PATH = path.join(os.tmpdir(), `onboarding-test-${process.pid}.db`);
+
 import { getDb } from '../src/db/client.js';
 import { runOnboardingSupervisor } from '../src/supervisor/stateMachine.js';
-import crypto from 'node:crypto';
 
 const sampleCase: EmployeeCase = {
   employeeId: 'EMP-2026-999',
