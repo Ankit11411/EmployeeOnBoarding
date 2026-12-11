@@ -1,0 +1,683 @@
+{
+  "scenarios": [
+    {
+      "scenario": "1. Clean (Rahul Sharma)",
+      "employeeId": "EMP-2026-001",
+      "fullName": "Rahul Sharma",
+      "dob": "1996-05-14",
+      "gender": "Male",
+      "email": "rahul.sharma@example.com",
+      "phone": "+919876543210",
+      "department": "Engineering",
+      "designation": "Senior Software Engineer",
+      "employmentType": "Full-time",
+      "joiningDate": "2027-01-05",
+      "annualCtc": 1200000,
+      "workLocation": "Bengaluru",
+      "reportingManager": "Ananya Verma",
+      "employmentStatus": "ONBOARDING_PENDING",
+      "identity": {
+        "pan": "ABCDE1234F",
+        "aadhaarLast4": "4321",
+        "nationality": "Indian",
+        "permanentAddress": "42 MG Road, Indiranagar, Bengaluru, Karnataka 560038",
+        "currentAddress": "42 MG Road, Indiranagar, Bengaluru, Karnataka 560038"
+      },
+      "documents": [
+        {
+          "docType": "PAN_Card.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Rahul Sharma",
+            "pan": "ABCDE1234F",
+            "dob": "1996-05-14"
+          }
+        },
+        {
+          "docType": "Aadhaar_Card.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Rahul Sharma",
+            "dob": "1996-05-14",
+            "address": "42 MG Road, Indiranagar, Bengaluru, Karnataka 560038",
+            "aadhaarLast4": "4321"
+          }
+        },
+        {
+          "docType": "Resume.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Rahul Sharma",
+            "totalExperienceYears": 5,
+            "lastEmployer": "Acme Tech Pvt Ltd",
+            "highestQualification": "B.Tech Computer Science"
+          }
+        },
+        {
+          "docType": "Degree_Certificate.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Rahul Sharma",
+            "degree": "B.Tech Computer Science",
+            "university": "VTU Belagavi",
+            "passingYear": 2018
+          }
+        },
+        {
+          "docType": "Experience_Letter.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Rahul Sharma",
+            "employer": "Acme Tech Pvt Ltd",
+            "designation": "Software Engineer",
+            "startDate": "2021-06-01",
+            "endDate": "2026-11-30"
+          }
+        },
+        {
+          "docType": "Salary_Slips.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Rahul Sharma",
+            "employer": "Acme Tech Pvt Ltd",
+            "monthlyGross": 75000,
+            "months": [
+              "2026-09",
+              "2026-10",
+              "2026-11"
+            ]
+          }
+        },
+        {
+          "docType": "Offer_Letter.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Rahul Sharma",
+            "designation": "Senior Software Engineer",
+            "annualCtc": 1200000,
+            "joiningDate": "2027-01-05"
+          }
+        }
+      ]
+    },
+    {
+      "scenario": "2. Missing documents (Priya Nair)",
+      "employeeId": "EMP-2026-002",
+      "fullName": "Priya Nair",
+      "dob": "1995-08-22",
+      "gender": "Female",
+      "email": "priya.nair@example.com",
+      "phone": "+919812345678",
+      "department": "Finance",
+      "designation": "Financial Analyst",
+      "employmentType": "Full-time",
+      "joiningDate": "2027-01-12",
+      "annualCtc": 1000000,
+      "workLocation": "Mumbai",
+      "reportingManager": "Rohan Kulkarni",
+      "employmentStatus": "ONBOARDING_PENDING",
+      "identity": {
+        "pan": "FGHIJ5678K",
+        "aadhaarLast4": "8765",
+        "nationality": "Indian",
+        "permanentAddress": "14 Marine Drive, Mumbai, Maharashtra 400020",
+        "currentAddress": "14 Marine Drive, Mumbai, Maharashtra 400020"
+      },
+      "documents": [
+        {
+          "docType": "PAN_Card.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Priya Nair",
+            "pan": "FGHIJ5678K",
+            "dob": "1995-08-22"
+          }
+        },
+        {
+          "docType": "Aadhaar_Card.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Priya Nair",
+            "dob": "1995-08-22",
+            "address": "14 Marine Drive, Mumbai, Maharashtra 400020",
+            "aadhaarLast4": "8765"
+          }
+        },
+        {
+          "docType": "Resume.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Priya Nair",
+            "totalExperienceYears": 4,
+            "lastEmployer": "FinEdge Corp",
+            "highestQualification": "MBA Finance"
+          }
+        },
+        {
+          "docType": "Salary_Slips.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Priya Nair",
+            "employer": "FinEdge Corp",
+            "monthlyGross": 65000,
+            "months": [
+              "2026-09",
+              "2026-10",
+              "2026-11"
+            ]
+          }
+        },
+        {
+          "docType": "Offer_Letter.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Priya Nair",
+            "designation": "Financial Analyst",
+            "annualCtc": 1000000,
+            "joiningDate": "2027-01-12"
+          }
+        }
+      ]
+    },
+    {
+      "scenario": "3. Name mismatch (Rahul Kumar Sharma / R. Sharma)",
+      "employeeId": "EMP-2026-003",
+      "fullName": "Rahul Sharma",
+      "dob": "1996-05-14",
+      "gender": "Male",
+      "email": "rahul.k.sharma@example.com",
+      "phone": "+919876543211",
+      "department": "Engineering",
+      "designation": "Software Engineer",
+      "employmentType": "Full-time",
+      "joiningDate": "2027-01-15",
+      "annualCtc": 1100000,
+      "workLocation": "Bengaluru",
+      "reportingManager": "Ananya Verma",
+      "employmentStatus": "ONBOARDING_PENDING",
+      "identity": {
+        "pan": "ABCPS1234F",
+        "aadhaarLast4": "4322",
+        "nationality": "Indian",
+        "permanentAddress": "42 MG Road, Indiranagar, Bengaluru, Karnataka 560038",
+        "currentAddress": "42 MG Road, Indiranagar, Bengaluru, Karnataka 560038"
+      },
+      "documents": [
+        {
+          "docType": "PAN_Card.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Rahul Kumar Sharma",
+            "pan": "ABCPS1234F",
+            "dob": "1996-05-14"
+          }
+        },
+        {
+          "docType": "Aadhaar_Card.pdf",
+          "present": true,
+          "extracted": {
+            "name": "R. Sharma",
+            "dob": "1996-05-14",
+            "address": "42 MG Road, Indiranagar, Bengaluru, Karnataka 560038",
+            "aadhaarLast4": "4322"
+          }
+        },
+        {
+          "docType": "Resume.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Rahul Sharma",
+            "totalExperienceYears": 4,
+            "lastEmployer": "Acme Tech Pvt Ltd",
+            "highestQualification": "B.Tech"
+          }
+        },
+        {
+          "docType": "Degree_Certificate.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Rahul Sharma",
+            "degree": "B.Tech",
+            "university": "VTU",
+            "passingYear": 2018
+          }
+        },
+        {
+          "docType": "Experience_Letter.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Rahul Sharma",
+            "employer": "Acme Tech Pvt Ltd",
+            "designation": "Developer",
+            "startDate": "2022-01-01",
+            "endDate": "2026-11-30"
+          }
+        },
+        {
+          "docType": "Salary_Slips.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Rahul Sharma",
+            "employer": "Acme Tech Pvt Ltd",
+            "monthlyGross": 70000,
+            "months": [
+              "2026-09",
+              "2026-10",
+              "2026-11"
+            ]
+          }
+        },
+        {
+          "docType": "Offer_Letter.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Rahul Sharma",
+            "designation": "Software Engineer",
+            "annualCtc": 1100000,
+            "joiningDate": "2027-01-15"
+          }
+        }
+      ]
+    },
+    {
+      "scenario": "4. DOB mismatch (Vikram Patel)",
+      "employeeId": "EMP-2026-004",
+      "fullName": "Vikram Patel",
+      "dob": "1994-03-10",
+      "gender": "Male",
+      "email": "vikram.patel@example.com",
+      "phone": "+919822334455",
+      "department": "Product",
+      "designation": "Product Manager",
+      "employmentType": "Full-time",
+      "joiningDate": "2027-02-01",
+      "annualCtc": 1800000,
+      "workLocation": "Pune",
+      "reportingManager": "Meera Iyer",
+      "employmentStatus": "ONBOARDING_PENDING",
+      "identity": {
+        "pan": "KLMNP4321Q",
+        "aadhaarLast4": "9988",
+        "nationality": "Indian",
+        "permanentAddress": "10 FC Road, Pune, Maharashtra 411004",
+        "currentAddress": "10 FC Road, Pune, Maharashtra 411004"
+      },
+      "documents": [
+        {
+          "docType": "PAN_Card.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Vikram Patel",
+            "pan": "KLMNP4321Q",
+            "dob": "1994-03-10"
+          }
+        },
+        {
+          "docType": "Aadhaar_Card.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Vikram Patel",
+            "dob": "1991-09-25",
+            "address": "10 FC Road, Pune, Maharashtra 411004",
+            "aadhaarLast4": "9988"
+          }
+        },
+        {
+          "docType": "Resume.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Vikram Patel",
+            "totalExperienceYears": 6,
+            "lastEmployer": "ProdWorks",
+            "highestQualification": "MBA"
+          }
+        },
+        {
+          "docType": "Degree_Certificate.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Vikram Patel",
+            "degree": "MBA",
+            "university": "Pune University",
+            "passingYear": 2018
+          }
+        },
+        {
+          "docType": "Experience_Letter.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Vikram Patel",
+            "employer": "ProdWorks",
+            "designation": "APM",
+            "startDate": "2020-07-01",
+            "endDate": "2026-12-15"
+          }
+        },
+        {
+          "docType": "Salary_Slips.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Vikram Patel",
+            "employer": "ProdWorks",
+            "monthlyGross": 110000,
+            "months": [
+              "2026-10",
+              "2026-11",
+              "2026-12"
+            ]
+          }
+        },
+        {
+          "docType": "Offer_Letter.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Vikram Patel",
+            "designation": "Product Manager",
+            "annualCtc": 1800000,
+            "joiningDate": "2027-02-01"
+          }
+        }
+      ]
+    },
+    {
+      "scenario": "5. Offer mismatch (Sneha Reddy)",
+      "employeeId": "EMP-2026-005",
+      "fullName": "Sneha Reddy",
+      "dob": "1997-11-02",
+      "gender": "Female",
+      "email": "sneha.reddy@example.com",
+      "phone": "+919845612390",
+      "department": "Engineering",
+      "designation": "Backend Engineer",
+      "employmentType": "Full-time",
+      "joiningDate": "2027-01-20",
+      "annualCtc": 1200000,
+      "workLocation": "Hyderabad",
+      "reportingManager": "Karthik Rao",
+      "employmentStatus": "ONBOARDING_PENDING",
+      "identity": {
+        "pan": "QRSTU9876V",
+        "aadhaarLast4": "1122",
+        "nationality": "Indian",
+        "permanentAddress": "88 Jubilee Hills, Hyderabad, Telangana 500033",
+        "currentAddress": "88 Jubilee Hills, Hyderabad, Telangana 500033"
+      },
+      "documents": [
+        {
+          "docType": "PAN_Card.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Sneha Reddy",
+            "pan": "QRSTU9876V",
+            "dob": "1997-11-02"
+          }
+        },
+        {
+          "docType": "Aadhaar_Card.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Sneha Reddy",
+            "dob": "1997-11-02",
+            "address": "88 Jubilee Hills, Hyderabad, Telangana 500033",
+            "aadhaarLast4": "1122"
+          }
+        },
+        {
+          "docType": "Resume.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Sneha Reddy",
+            "totalExperienceYears": 4,
+            "lastEmployer": "CloudSys",
+            "highestQualification": "B.Tech"
+          }
+        },
+        {
+          "docType": "Degree_Certificate.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Sneha Reddy",
+            "degree": "B.Tech",
+            "university": "JNTU",
+            "passingYear": 2019
+          }
+        },
+        {
+          "docType": "Experience_Letter.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Sneha Reddy",
+            "employer": "CloudSys",
+            "designation": "SDE",
+            "startDate": "2022-05-01",
+            "endDate": "2026-12-01"
+          }
+        },
+        {
+          "docType": "Salary_Slips.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Sneha Reddy",
+            "employer": "CloudSys",
+            "monthlyGross": 80000,
+            "months": [
+              "2026-10",
+              "2026-11",
+              "2026-12"
+            ]
+          }
+        },
+        {
+          "docType": "Offer_Letter.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Sneha Reddy",
+            "designation": "Backend Engineer",
+            "annualCtc": 1800000,
+            "joiningDate": "2027-01-20"
+          }
+        }
+      ]
+    },
+    {
+      "scenario": "6. Timeline anomaly (Arjun Mehta)",
+      "employeeId": "EMP-2026-006",
+      "fullName": "Arjun Mehta",
+      "dob": "1996-01-19",
+      "gender": "Male",
+      "email": "arjun.mehta@example.com",
+      "phone": "+919811223344",
+      "department": "Data",
+      "designation": "Data Scientist",
+      "employmentType": "Full-time",
+      "joiningDate": "2027-01-25",
+      "annualCtc": 1500000,
+      "workLocation": "Gurugram",
+      "reportingManager": "Neha Kapoor",
+      "employmentStatus": "ONBOARDING_PENDING",
+      "identity": {
+        "pan": "UVWXY1122Z",
+        "aadhaarLast4": "5566",
+        "nationality": "Indian",
+        "permanentAddress": "22 DLF Phase 2, Gurugram, Haryana 122002",
+        "currentAddress": "22 DLF Phase 2, Gurugram, Haryana 122002"
+      },
+      "documents": [
+        {
+          "docType": "PAN_Card.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Arjun Mehta",
+            "pan": "UVWXY1122Z",
+            "dob": "1996-01-19"
+          }
+        },
+        {
+          "docType": "Aadhaar_Card.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Arjun Mehta",
+            "dob": "1996-01-19",
+            "address": "22 DLF Phase 2, Gurugram, Haryana 122002",
+            "aadhaarLast4": "5566"
+          }
+        },
+        {
+          "docType": "Resume.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Arjun Mehta",
+            "totalExperienceYears": 5,
+            "lastEmployer": "DataLabs",
+            "highestQualification": "M.Sc Data Science"
+          }
+        },
+        {
+          "docType": "Degree_Certificate.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Arjun Mehta",
+            "degree": "M.Sc Data Science",
+            "university": "Delhi University",
+            "passingYear": 2024
+          }
+        },
+        {
+          "docType": "Experience_Letter.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Arjun Mehta",
+            "employer": "DataLabs",
+            "designation": "Analyst",
+            "startDate": "2021-03-01",
+            "endDate": "2026-12-01"
+          }
+        },
+        {
+          "docType": "Salary_Slips.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Arjun Mehta",
+            "employer": "DataLabs",
+            "monthlyGross": 95000,
+            "months": [
+              "2026-10",
+              "2026-11",
+              "2026-12"
+            ]
+          }
+        },
+        {
+          "docType": "Offer_Letter.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Arjun Mehta",
+            "designation": "Data Scientist",
+            "annualCtc": 1500000,
+            "joiningDate": "2027-01-25"
+          }
+        }
+      ]
+    },
+    {
+      "scenario": "7. Large hike (Kavya Krishnan)",
+      "employeeId": "EMP-2026-007",
+      "fullName": "Kavya Krishnan",
+      "dob": "1998-07-08",
+      "gender": "Female",
+      "email": "kavya.krishnan@example.com",
+      "phone": "+919899887766",
+      "department": "Engineering",
+      "designation": "Staff Engineer",
+      "employmentType": "Full-time",
+      "joiningDate": "2027-02-10",
+      "annualCtc": 1200000,
+      "workLocation": "Chennai",
+      "reportingManager": "Suresh Babu",
+      "employmentStatus": "ONBOARDING_PENDING",
+      "identity": {
+        "pan": "LMNOP3344R",
+        "aadhaarLast4": "7788",
+        "nationality": "Indian",
+        "permanentAddress": "5 Anna Nagar, Chennai, Tamil Nadu 600040",
+        "currentAddress": "5 Anna Nagar, Chennai, Tamil Nadu 600040"
+      },
+      "documents": [
+        {
+          "docType": "PAN_Card.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Kavya Krishnan",
+            "pan": "LMNOP3344R",
+            "dob": "1998-07-08"
+          }
+        },
+        {
+          "docType": "Aadhaar_Card.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Kavya Krishnan",
+            "dob": "1998-07-08",
+            "address": "5 Anna Nagar, Chennai, Tamil Nadu 600040",
+            "aadhaarLast4": "7788"
+          }
+        },
+        {
+          "docType": "Resume.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Kavya Krishnan",
+            "totalExperienceYears": 3,
+            "lastEmployer": "StartUpX",
+            "highestQualification": "B.E. CS"
+          }
+        },
+        {
+          "docType": "Degree_Certificate.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Kavya Krishnan",
+            "degree": "B.E. CS",
+            "university": "Anna University",
+            "passingYear": 2020
+          }
+        },
+        {
+          "docType": "Experience_Letter.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Kavya Krishnan",
+            "employer": "StartUpX",
+            "designation": "Junior Dev",
+            "startDate": "2023-06-01",
+            "endDate": "2026-12-31"
+          }
+        },
+        {
+          "docType": "Salary_Slips.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Kavya Krishnan",
+            "employer": "StartUpX",
+            "monthlyGross": 33333,
+            "months": [
+              "2026-10",
+              "2026-11",
+              "2026-12"
+            ]
+          }
+        },
+        {
+          "docType": "Offer_Letter.pdf",
+          "present": true,
+          "extracted": {
+            "name": "Kavya Krishnan",
+            "designation": "Staff Engineer",
+            "annualCtc": 1200000,
+            "joiningDate": "2027-02-10"
+          }
+        }
+      ]
+    }
+  ]
+}
